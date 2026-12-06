@@ -1,0 +1,6 @@
+{
+  "name": "AI Trading Agent",
+  "description": "Analisis market real-time, indikator EMA/RSI/MACD/ATR, struktur SMC/ICT, kalkulator lot Exness MT5, dan analis AI untuk XAU/USD, EUR/USD, GBP/USD, dan USD/JPY.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
